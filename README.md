@@ -57,4 +57,4 @@ Keep the CSV in the same folder as `app.py`, or upload it from the sidebar.
 
 ## Author
 
-Shital Joshi | 13 December 2026 | Healthcare & Placement Outcome Analytics
+Shital Joshi | 15 December 2026 | Healthcare & Placement Outcome Analytics
