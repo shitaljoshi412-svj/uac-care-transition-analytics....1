@@ -188,5 +188,5 @@ with tabs[4]:
 **Caveats.** Reports are Sun-Thu only; missing days are not imputed. HHS census changes also reflect inflows other than CBP
 transfers (e.g. ICE and direct referrals) and age-outs, so stage flows do not reconcile exactly to the census.
 Implied length of stay is a steady-state approximation.""")
-    st.download_button("Download computed metrics (CSV)", d.to_csv(index=False), "uac_metrics.csv", "text/csv")
-    st.dataframe(d.tail(50), use_container_width=True)download_button("Download CSV", dg.to_csv().encode(), "uac_metrics.csv")
+   st.download_button("Download computed metrics (CSV)", d.to_csv(index=False), "uac_metrics.csv", "text/csv")
+st.dataframe(d.tail(50), use_container_width=True)
