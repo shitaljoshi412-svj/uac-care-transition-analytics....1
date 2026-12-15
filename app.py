@@ -189,4 +189,4 @@ with tabs[4]:
 transfers (e.g. ICE and direct referrals) and age-outs, so stage flows do not reconcile exactly to the census.
 Implied length of stay is a steady-state approximation.""")
    st.download_button("Download computed metrics (CSV)", d.to_csv(index=False), "uac_metrics.csv", "text/csv")
-st.dataframe(d.tail(50), use_container_width=True)
+   st.dataframe(d.tail(50), use_container_width=True)
